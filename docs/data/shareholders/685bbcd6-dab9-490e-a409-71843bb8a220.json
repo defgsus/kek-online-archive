@@ -18,7 +18,7 @@
   "name": "Stadtwerke Jena GmbH",
   "naturalPerson": false,
   "squuid": "685bbcd6-dab9-490e-a409-71843bb8a220",
-  "controlDate": "2026-06-11T10:43:11.589Z",
+  "controlDate": "2026-11-30T16:20:33.625Z",
   "streetNumber": "39",
   "organizations": [
     {
@@ -33,5 +33,17 @@
       "fullName": "Thüringer Landesmedienanstalt"
     }
   ],
-  "zipcode": "07745"
+  "zipcode": "07745",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Stadt Jena",
+        "squuid": "6a2a91b4-3ea3-4e77-b29f-ed83b18297f1"
+      },
+      "squuid": "6a2a91ca-0b4b-4989-a36a-3de1012170aa",
+      "state": "active"
+    }
+  ]
 }

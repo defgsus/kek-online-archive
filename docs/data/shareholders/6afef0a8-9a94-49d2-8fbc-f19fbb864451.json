@@ -1,13 +1,33 @@
 {
-  "name": "Morgan Stanley & Co. International plc.",
-  "squuid": "6afef0a8-9a94-49d2-8fbc-f19fbb864451",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 6.79,
+      "held": {
+        "name": "PUMA SE",
+        "squuid": "5be1a6b6-f4dc-408b-8b70-0589d25a76c7"
+      },
+      "squuid": "6afef0c5-7dde-42db-bb0e-795694d6f8cf",
+      "state": "active"
+    }
+  ],
   "state": "active",
+  "city": "Wilmington (USA)",
+  "pseudoCompany": false,
+  "name": "Morgan Stanley & Co. International plc.",
+  "naturalPerson": false,
+  "squuid": "6afef0a8-9a94-49d2-8fbc-f19fbb864451",
+  "controlDate": "2026-12-01T10:53:48.795Z",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
   ]
 }

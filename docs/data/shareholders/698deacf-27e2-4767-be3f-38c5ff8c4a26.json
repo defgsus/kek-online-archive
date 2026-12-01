@@ -1,5 +1,6 @@
 {
   "name": "Hoffmann, Hermann-Josef",
+  "pseudoCompany": false,
   "squuid": "698deacf-27e2-4767-be3f-38c5ff8c4a26",
   "owns": [
     {
@@ -11,19 +12,27 @@
       },
       "squuid": "698deb13-ff7e-4b82-8029-b58b72073852",
       "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 33.06,
+      "held": {
+        "name": "Dieter Schwarz TV-Vermögensverwaltung GmbH",
+        "squuid": "698defba-caa1-4606-875e-ca16e51c9079"
+      },
+      "squuid": "6992e320-47be-437b-a3be-6b6c276fd095",
+      "state": "active"
     }
   ],
+  "city": "Saarbrücken",
   "state": "active",
   "organizations": [
     {
-      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-      "name": "KEK",
-      "type": "organization"
-    },
-    {
-      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-      "name": "DL",
-      "type": "organization"
+      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+      "name": "GGS",
+      "type": "organization",
+      "fullName": "Gemeinsame Geschaeftsstelle"
     }
-  ]
+  ],
+  "naturalPerson": true
 }

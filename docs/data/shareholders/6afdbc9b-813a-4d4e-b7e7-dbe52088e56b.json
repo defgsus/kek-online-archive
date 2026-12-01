@@ -1,13 +1,37 @@
 {
-  "name": "Viessmann Generations Group GmbH & Co. KG",
-  "squuid": "6afdbc9b-813a-4d4e-b7e7-dbe52088e56b",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "held": {
+        "name": "Viessmann Sports GmbH",
+        "squuid": "6af58c77-964d-4abc-82a2-12f9245ee8de"
+      },
+      "squuid": "6afdbd16-737f-4127-992d-add959216664",
+      "state": "active"
+    }
+  ],
   "state": "active",
+  "city": "Battenberg (Eder)",
+  "pseudoCompany": false,
+  "street": "Im Birkenried",
+  "name": "Viessmann Generations Group GmbH & Co. KG",
+  "naturalPerson": false,
+  "limitedPartnership": true,
+  "squuid": "6afdbc9b-813a-4d4e-b7e7-dbe52088e56b",
+  "controlDate": "2026-12-01T11:09:42.529Z",
+  "streetNumber": "1",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
-  ]
+  ],
+  "zipcode": "35088"
 }

@@ -43,14 +43,10 @@
   "streetNumber": "35",
   "organizations": [
     {
-      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
-      "name": "KEK",
-      "type": "organization"
-    },
-    {
-      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-      "name": "DL",
-      "type": "organization"
+      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+      "name": "GGS",
+      "type": "organization",
+      "fullName": "Gemeinsame Geschaeftsstelle"
     }
   ],
   "zipcode": "74172",
@@ -129,12 +125,22 @@
     },
     {
       "type": "own",
-      "capitalShares": 28.57,
+      "capitalShares": 14.29,
       "holder": {
         "name": "Dieter Schwarz TV-Vermögensverwaltung GmbH",
         "squuid": "698defba-caa1-4606-875e-ca16e51c9079"
       },
       "squuid": "6992f4b5-2057-4489-8bc0-0373da1a5b85",
+      "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 14.29,
+      "holder": {
+        "name": "Heinricht, Dr. Frank",
+        "squuid": "6b0965b0-cafe-49ed-b956-d05d4be2f6f5"
+      },
+      "squuid": "6b0965d6-87fd-4667-a173-befccc352970",
       "state": "active"
     }
   ]

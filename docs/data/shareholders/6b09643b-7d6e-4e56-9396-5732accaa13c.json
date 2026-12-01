@@ -1,13 +1,36 @@
 {
-  "name": "Schwarz New Ventures Holding GmbH",
-  "squuid": "6b09643b-7d6e-4e56-9396-5732accaa13c",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "held": {
+        "name": "Schwarz New Ventures GmbH",
+        "squuid": "68f22160-a307-415b-a32c-1822368b11ad"
+      },
+      "squuid": "6b096465-e71d-4a8f-a711-2527edf44e38",
+      "state": "active"
+    }
+  ],
   "state": "active",
+  "city": "Neckarsulm",
+  "pseudoCompany": false,
+  "street": "Stiftsbergstr.",
+  "name": "Schwarz New Ventures Holding GmbH",
+  "naturalPerson": false,
+  "squuid": "6b09643b-7d6e-4e56-9396-5732accaa13c",
+  "controlDate": "2026-12-01T10:57:12.340Z",
+  "streetNumber": "1",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
-  ]
+  ],
+  "zipcode": "74172"
 }
