@@ -1,0 +1,63 @@
+{
+  "state": "active",
+  "city": "Mühlacker",
+  "pseudoCompany": false,
+  "street": "Kißlingweg",
+  "name": "Elser Medien GmbH & Co. KG",
+  "naturalPerson": false,
+  "limitedPartnership": true,
+  "squuid": "6b1001ac-c701-4d42-86ef-94aa12015979",
+  "controlDate": "2026-12-02T11:34:56.795Z",
+  "streetNumber": "35",
+  "organizations": [
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
+    }
+  ],
+  "zipcode": "75417",
+  "operates": [
+    {
+      "type": "operate",
+      "held": {
+        "name": "Mühlacker Tagblatt",
+        "squuid": "5be1a6b1-c6cc-493f-b0c2-6dcd2e3dac08"
+      },
+      "squuid": "6b1001cc-45fd-44ed-adf1-c0e24d9703af",
+      "state": "active"
+    },
+    {
+      "type": "operate",
+      "held": {
+        "name": "www.muehlacker-tagblatt.de",
+        "squuid": "5be1a6b1-da41-4b2b-bd2f-125ecf6cec42"
+      },
+      "squuid": "6b1001ea-8570-49e7-b57e-cf8ccf71e59e",
+      "state": "active"
+    }
+  ],
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Südwest Presse Neckar-Alb GmbH & Co. KG",
+        "squuid": "5be1a6b6-7896-41d7-86fd-15daa70439d8"
+      },
+      "squuid": "6b1002ff-593f-46ea-9dc4-63596cce3f12",
+      "state": "active"
+    },
+    {
+      "complementaryPartner": true,
+      "type": "own",
+      "capitalShares": 0.0,
+      "holder": {
+        "name": "Südwest Presse Neckar-Alb Verwaltungs GmbH",
+        "squuid": "5ee23707-ab9d-45d8-a3a0-491302cba836"
+      },
+      "squuid": "6b100318-78e2-445f-b707-2f44bf0bf235",
+      "state": "active"
+    }
+  ]
+}

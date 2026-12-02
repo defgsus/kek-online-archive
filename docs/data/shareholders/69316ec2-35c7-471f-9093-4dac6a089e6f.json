@@ -28,7 +28,7 @@
   "name": "Sternevent GmbH",
   "naturalPerson": false,
   "squuid": "69316ec2-35c7-471f-9093-4dac6a089e6f",
-  "controlDate": "2026-06-11T11:53:30.358Z",
+  "controlDate": "2026-12-01T11:34:19.853Z",
   "streetNumber": "5",
   "organizations": [
     {
@@ -43,5 +43,17 @@
       "fullName": "Thüringer Landesmedienanstalt"
     }
   ],
-  "zipcode": "07743"
+  "zipcode": "07743",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Carl Zeiss-Siedlung GmbH",
+        "squuid": "6a2aa194-29fc-4ae6-b1d8-d1b245361041"
+      },
+      "squuid": "6a2aa1b6-c1e2-46ba-9749-773d9bfb39ca",
+      "state": "active"
+    }
+  ]
 }
