@@ -29,7 +29,7 @@
   "naturalPerson": false,
   "limitedPartnership": true,
   "squuid": "695e36aa-95b3-4561-959f-1b9d8ea4a01f",
-  "controlDate": "2026-06-12T16:52:34.329Z",
+  "controlDate": "2026-12-03T16:38:28.246Z",
   "streetNumber": "39",
   "organizations": [
     {
@@ -44,5 +44,17 @@
       "fullName": "Thüringer Landesmedienanstalt"
     }
   ],
-  "zipcode": "80335"
+  "zipcode": "80335",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Streubesitz an der Thüga Holding GmbH & Co. KG a.A",
+        "squuid": "6a2c3987-6d5f-44c1-bc6d-da5dfcf477b1"
+      },
+      "squuid": "6a2c39a4-d53e-4eeb-8d35-06b5c4547dc7",
+      "state": "active"
+    }
+  ]
 }

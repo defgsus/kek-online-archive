@@ -1,6 +1,19 @@
 {
-  "name": "Turner Broadcasting System International, Inc.",
+  "state": "active",
+  "city": "Atlanta, Georgia/USA",
   "pseudoCompany": false,
+  "name": "Turner Broadcasting System International, Inc.",
+  "naturalPerson": false,
+  "squuid": "5be1a6b6-62f5-4f25-9978-4424099af2fd",
+  "controlDate": "2026-12-03T17:31:38.381Z",
+  "organizations": [
+    {
+      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+      "name": "GGS",
+      "type": "organization",
+      "fullName": "Gemeinsame Geschaeftsstelle"
+    }
+  ],
   "ownedBy": [
     {
       "type": "own",
@@ -12,17 +25,5 @@
       "squuid": "5be1a6b7-22d1-4d31-9385-67f81f9f8459",
       "state": "active"
     }
-  ],
-  "squuid": "5be1a6b6-62f5-4f25-9978-4424099af2fd",
-  "city": "Atlanta, Georgia/USA",
-  "organizations": [
-    {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
-    }
-  ],
-  "state": "active",
-  "naturalPerson": false
+  ]
 }

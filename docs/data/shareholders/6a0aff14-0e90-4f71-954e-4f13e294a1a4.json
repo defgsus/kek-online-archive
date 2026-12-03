@@ -7,6 +7,7 @@
         "name": "Jos. Thomann'sche Buchdruckerei Verlag der Landshuter Zeitung KG",
         "squuid": "5be1a6b6-28be-407a-b3f2-c6e61df42d74"
       },
+      "liabilitySum": 0.07,
       "squuid": "6a0aff36-c40c-451c-b320-bc6233eec3d4",
       "state": "active"
     }
@@ -18,7 +19,7 @@
   "name": "Thomann GmbH",
   "naturalPerson": false,
   "squuid": "6a0aff14-0e90-4f71-954e-4f13e294a1a4",
-  "controlDate": "2026-06-02T08:45:27.954Z",
+  "controlDate": "2026-12-03T16:26:31.298Z",
   "streetNumber": "89",
   "organizations": [
     {
@@ -122,5 +123,17 @@
       "fullName": "Niedersächsische Landesmedienanstalt"
     }
   ],
-  "zipcode": "84028"
+  "zipcode": "84028",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Balle, Dr. Martin",
+        "squuid": "5c6edd1d-d366-4f77-ae7b-fbb6cf2f299e"
+      },
+      "squuid": "6a1e9890-87b5-4dbc-b6e4-4106660d7a0f",
+      "state": "active"
+    }
+  ]
 }
