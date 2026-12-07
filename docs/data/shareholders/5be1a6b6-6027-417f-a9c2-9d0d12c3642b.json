@@ -34,7 +34,7 @@
       "type": "own",
       "capitalShares": 100.0,
       "held": {
-        "name": "Ulrich'sche Buchdruckerei und Verlag GmbH & Co KG",
+        "name": "SV Lokal GmbH & Co. KG",
         "squuid": "5be1a6b6-8f6c-4f1f-89de-457741369f4d"
       },
       "squuid": "5be1a6b8-fda2-4b0a-a088-e484896a09ba",
@@ -195,7 +195,7 @@
       "type": "own",
       "capitalShares": 100.0,
       "held": {
-        "name": "UBV Verwaltungs-GmbH",
+        "name": "SV Lokal Verwaltungs-GmbH",
         "squuid": "5ebbafbb-a826-4637-83ac-a6d65967b0df"
       },
       "squuid": "5f0ee470-8b6c-4feb-a8da-fe8845d93a5a",
@@ -290,6 +290,26 @@
       },
       "squuid": "63a1d3f8-574b-4d1e-895a-d7f6478e48b5",
       "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 21.06,
+      "held": {
+        "name": "Radio RT 4 Verwaltungs-GmbH",
+        "squuid": "5ef314c8-cb90-4e80-83ba-bb85608e5223"
+      },
+      "squuid": "6b0434b0-a54d-48b7-9bb7-6f868afd946d",
+      "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 21.06,
+      "held": {
+        "name": "Radio RT 4 GmbH & Co. Programm- und Beteiligungsgesellschaft KG",
+        "squuid": "5c98ece2-cbcf-4b69-b373-0f1117ff5746"
+      },
+      "squuid": "6b043513-31e3-4647-87a4-9d448d86ad1c",
+      "state": "active"
     }
   ],
   "state": "active",
@@ -316,10 +336,28 @@
       "fullName": "Gemeinsame Geschaeftsstelle"
     },
     {
+      "squuid": "5b0830ad-2ee5-49b4-b028-a4613bb01c2e",
+      "name": "mabb",
+      "type": "organization",
+      "fullName": "Medienanstalt Berlin-Brandenburg"
+    },
+    {
       "squuid": "5b0830c1-8ded-40dd-9d37-2a1a21efaff5",
       "name": "BLM",
       "type": "organization",
       "fullName": "Bayerische Landeszentrale für neue Medien"
+    },
+    {
+      "squuid": "5b0830d3-6eed-43cd-8b57-958937d68a9f",
+      "name": "Medienanstalt Hessen",
+      "type": "organization",
+      "fullName": "Medienanstalt Hessen"
+    },
+    {
+      "squuid": "5b0830d9-f42f-4d90-b6c6-972961be484a",
+      "name": "LMS",
+      "type": "organization",
+      "fullName": "Landesmedienanstalt Saarland"
     },
     {
       "squuid": "5b0830e0-995b-4e41-bc1e-678fbd483756",
@@ -625,7 +663,7 @@
       "type": "own",
       "capitalShares": 0.33,
       "holder": {
-        "name": "Ulrich'sche Buchdruckerei und Verlag GmbH & Co KG",
+        "name": "SV Lokal GmbH & Co. KG",
         "squuid": "5be1a6b6-8f6c-4f1f-89de-457741369f4d"
       },
       "liabilitySum": 1.7,
