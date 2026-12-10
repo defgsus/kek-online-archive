@@ -1,13 +1,29 @@
 {
   "name": "MXV II Beteiligungs AG",
   "squuid": "6b0eabf8-19bd-46ba-a6ec-0a5e701da8f5",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 11.0,
+      "held": {
+        "name": "Viessmann Generations Group GmbH & Co. KG",
+        "squuid": "6afdbc9b-813a-4d4e-b7e7-dbe52088e56b"
+      },
+      "squuid": "6b0eadff-4f81-49bc-bc7f-3cc765ab7de4",
+      "state": "active"
+    }
+  ],
   "state": "active",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
   ]
 }

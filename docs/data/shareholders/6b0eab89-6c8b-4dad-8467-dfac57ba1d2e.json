@@ -1,13 +1,30 @@
 {
   "name": "Viessmann Generations Group Beteiligungs OHG",
   "squuid": "6b0eab89-6c8b-4dad-8467-dfac57ba1d2e",
+  "owns": [
+    {
+      "complementaryPartner": true,
+      "type": "own",
+      "capitalShares": 0.0,
+      "held": {
+        "name": "Viessmann Generations Group GmbH & Co. KG",
+        "squuid": "6afdbc9b-813a-4d4e-b7e7-dbe52088e56b"
+      },
+      "squuid": "6b0eae4c-516f-4da7-bc6e-35a0eca2e1b9",
+      "state": "active"
+    }
+  ],
   "state": "active",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
   ]
 }

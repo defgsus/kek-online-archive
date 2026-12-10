@@ -1,13 +1,29 @@
 {
   "name": "Viessmann, Dr. Martin",
   "squuid": "6b0eac0d-0f0c-458e-ae0a-53e357c1940b",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 4.96,
+      "held": {
+        "name": "Viessmann Generations Group GmbH & Co. KG",
+        "squuid": "6afdbc9b-813a-4d4e-b7e7-dbe52088e56b"
+      },
+      "squuid": "6b0eae15-460f-487d-a506-46f11a87b39f",
+      "state": "active"
+    }
+  ],
   "state": "active",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
   ]
 }

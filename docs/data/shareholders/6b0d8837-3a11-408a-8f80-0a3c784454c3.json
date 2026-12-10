@@ -1,13 +1,29 @@
 {
   "name": "Obotritia Capital KGaA",
   "squuid": "6b0d8837-3a11-408a-8f80-0a3c784454c3",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 22.49,
+      "held": {
+        "name": "SPORTTOTAL AG",
+        "squuid": "5be1a6b6-584d-477e-b42b-4c094067a69f"
+      },
+      "squuid": "6b0d8857-a624-4093-8608-790727d28cb8",
+      "state": "active"
+    }
+  ],
   "state": "active",
   "organizations": [
     {
-      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
-      "name": "GGS",
-      "type": "organization",
-      "fullName": "Gemeinsame Geschaeftsstelle"
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
     }
   ]
 }
