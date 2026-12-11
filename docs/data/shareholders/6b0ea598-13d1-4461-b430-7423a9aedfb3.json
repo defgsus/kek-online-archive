@@ -1,6 +1,4 @@
 {
-  "name": "Ancat HoldCo GmbH & Co. KG",
-  "squuid": "6b0ea598-13d1-4461-b430-7423a9aedfb3",
   "owns": [
     {
       "type": "own",
@@ -14,6 +12,15 @@
     }
   ],
   "state": "active",
+  "city": "Frankfurt/M.",
+  "pseudoCompany": false,
+  "street": "Amelia-Mary-Earhart-Str.",
+  "name": "Ancat HoldCo GmbH & Co. KG",
+  "naturalPerson": false,
+  "limitedPartnership": true,
+  "squuid": "6b0ea598-13d1-4461-b430-7423a9aedfb3",
+  "controlDate": "2026-12-10T11:04:56.685Z",
+  "streetNumber": "8",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -24,6 +31,30 @@
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
       "type": "organization"
+    }
+  ],
+  "zipcode": "60549",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Ancat Sports Holding (HK) 2 Limited",
+        "squuid": "6b1a881d-305c-491e-9dda-a5b0b5356c01"
+      },
+      "squuid": "6b1a883c-4ef7-432e-8630-e3f16b12981a",
+      "state": "active"
+    },
+    {
+      "complementaryPartner": true,
+      "type": "own",
+      "capitalShares": 0.0,
+      "holder": {
+        "name": "Ancat HoldCo Management GmbH",
+        "squuid": "6b1a87e7-c8bc-4480-9349-0c13d1f8a838"
+      },
+      "squuid": "6b1a8852-cca0-4b01-9cf6-3a3d8f47d5de",
+      "state": "active"
     }
   ]
 }

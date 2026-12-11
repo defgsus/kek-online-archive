@@ -1,6 +1,4 @@
 {
-  "name": "Viessmann Generations Group Beteiligungs OHG",
-  "squuid": "6b0eab89-6c8b-4dad-8467-dfac57ba1d2e",
   "owns": [
     {
       "complementaryPartner": true,
@@ -15,6 +13,14 @@
     }
   ],
   "state": "active",
+  "city": "Battenberg (Eder)",
+  "pseudoCompany": false,
+  "street": "Im Birkenried",
+  "name": "Viessmann Generations Group Beteiligungs OHG",
+  "naturalPerson": false,
+  "squuid": "6b0eab89-6c8b-4dad-8467-dfac57ba1d2e",
+  "controlDate": "2026-12-10T11:17:55.279Z",
+  "streetNumber": "1",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -25,6 +31,29 @@
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
       "type": "organization"
+    }
+  ],
+  "zipcode": "35088",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 50.0,
+      "holder": {
+        "name": "Viessmann, Laura",
+        "squuid": "6b1a8ae0-5388-4c1f-957b-38defa5e80ab"
+      },
+      "squuid": "6b1a8b00-215e-47b5-adcc-ccc9f5739ece",
+      "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 50.0,
+      "holder": {
+        "name": "Viessmann Komplementär B.V.",
+        "squuid": "6b0eab6b-06ea-44e1-a6b8-3db19699af4b"
+      },
+      "squuid": "6b1a8b16-0e9c-4bfe-932a-c9a4b34c500c",
+      "state": "active"
     }
   ]
 }

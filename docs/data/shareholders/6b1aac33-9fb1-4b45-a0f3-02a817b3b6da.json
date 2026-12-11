@@ -1,0 +1,38 @@
+{
+  "name": "PIF - Public Investment Fund Saudi-Arabien",
+  "pseudoCompany": false,
+  "squuid": "6b1aac33-9fb1-4b45-a0f3-02a817b3b6da",
+  "owns": [
+    {
+      "type": "own",
+      "capitalShares": 16.3,
+      "held": {
+        "name": "Skydance Corporation",
+        "squuid": "6b1aa991-47ac-499f-a1ee-019214855057"
+      },
+      "squuid": "6b1aae55-6d68-4cee-a4e3-2d1ad2c6405d",
+      "state": "active",
+      "votingShares": 0.0
+    }
+  ],
+  "state": "active",
+  "organizations": [
+    {
+      "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
+      "name": "KEK",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
+      "name": "DL",
+      "type": "organization"
+    },
+    {
+      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+      "name": "GGS",
+      "type": "organization",
+      "fullName": "Gemeinsame Geschaeftsstelle"
+    }
+  ],
+  "naturalPerson": false
+}

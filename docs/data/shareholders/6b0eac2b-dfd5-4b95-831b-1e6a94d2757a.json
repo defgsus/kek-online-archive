@@ -1,6 +1,4 @@
 {
-  "name": "Viessmann Generations Beteiligungs AG",
-  "squuid": "6b0eac2b-dfd5-4b95-831b-1e6a94d2757a",
   "owns": [
     {
       "type": "own",
@@ -11,9 +9,27 @@
       },
       "squuid": "6b0eae2e-9a93-4eb0-b961-12f0a7b070bd",
       "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "held": {
+        "name": "MXV Beteiligungs AG",
+        "squuid": "6b0eabe7-c9b2-49f5-9291-173eb460f445"
+      },
+      "squuid": "6b1a90b5-b986-43dd-ab0c-d5c3ab581aad",
+      "state": "active"
     }
   ],
   "state": "active",
+  "city": "München",
+  "pseudoCompany": false,
+  "street": "Luisenstr.",
+  "name": "Viessmann Generations Beteiligungs AG",
+  "naturalPerson": false,
+  "squuid": "6b0eac2b-dfd5-4b95-831b-1e6a94d2757a",
+  "controlDate": "2026-12-10T11:28:38.400Z",
+  "streetNumber": "14",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
@@ -24,6 +40,19 @@
       "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
       "name": "DL",
       "type": "organization"
+    }
+  ],
+  "zipcode": "80333",
+  "ownedBy": [
+    {
+      "type": "own",
+      "capitalShares": 100.0,
+      "holder": {
+        "name": "Viessmann, Maximilian",
+        "squuid": "6b1a8ccd-c3c5-4dcb-af21-6095417fd5ac"
+      },
+      "squuid": "6b1a8ce6-ab42-401a-b173-53fc238215ea",
+      "state": "active"
     }
   ]
 }

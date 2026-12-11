@@ -1,6 +1,4 @@
 {
-  "name": "Viessmann Komplementär B.V.",
-  "squuid": "6b0eab6b-06ea-44e1-a6b8-3db19699af4b",
   "owns": [
     {
       "complementaryPartner": true,
@@ -12,9 +10,25 @@
       },
       "squuid": "6b0eae60-ff5c-456a-be1a-d8880786456d",
       "state": "active"
+    },
+    {
+      "type": "own",
+      "capitalShares": 50.0,
+      "held": {
+        "name": "Viessmann Generations Group Beteiligungs OHG",
+        "squuid": "6b0eab89-6c8b-4dad-8467-dfac57ba1d2e"
+      },
+      "squuid": "6b1a8b16-0e9c-4bfe-932a-c9a4b34c500c",
+      "state": "active"
     }
   ],
   "state": "active",
+  "city": "Venlo (NL)",
+  "pseudoCompany": false,
+  "name": "Viessmann Komplementär B.V.",
+  "naturalPerson": false,
+  "squuid": "6b0eab6b-06ea-44e1-a6b8-3db19699af4b",
+  "controlDate": "2026-12-10T11:22:33.081Z",
   "organizations": [
     {
       "squuid": "5adf79c7-7ca3-4d7a-939c-d5a256934b27",
