@@ -1,61 +1,21 @@
 {
-  "state": "active",
+  "state": "archived",
   "city": "Hamburg",
   "pseudoCompany": false,
   "street": "Speersort",
   "name": "Zeit Online GmbH",
   "naturalPerson": false,
   "squuid": "5be1a6b6-547b-49b7-8252-0c93219905df",
-  "controlDate": "2026-06-15T15:13:35.381Z",
+  "controlDate": "2026-12-14T10:49:03.836Z",
   "streetNumber": "1",
   "organizations": [
     {
-      "squuid": "5adf79c8-9f9e-4b59-a86f-7119603efa99",
-      "name": "DL",
-      "type": "organization"
+      "squuid": "5adf79c9-1b57-44c7-a29d-9130ab140fa9",
+      "name": "GGS",
+      "type": "organization",
+      "fullName": "Gemeinsame Geschaeftsstelle"
     }
   ],
   "zipcode": "20095",
-  "operates": [
-    {
-      "type": "operate",
-      "held": {
-        "name": "www.zeit.de",
-        "squuid": "5be1a6b1-f69f-487a-a35f-7650b87c5eb2"
-      },
-      "squuid": "5be1a6b9-25d7-4179-902e-d758e29b8fc7",
-      "state": "active"
-    },
-    {
-      "type": "operate",
-      "held": {
-        "name": "www.zeit.de/zett",
-        "squuid": "6348145c-9f47-4cf1-af6e-deee5fff2854"
-      },
-      "squuid": "63481474-423c-482b-acf2-40ea90185ead",
-      "state": "active"
-    },
-    {
-      "type": "operate",
-      "held": {
-        "name": "www.zeit.de/zeitmagazin",
-        "squuid": "6864deae-1752-4410-bb95-70ac7634712c"
-      },
-      "squuid": "6864def1-4cc3-4e97-9b7e-f0aecb621ee0",
-      "state": "active"
-    }
-  ],
-  "credits": "IJK",
-  "ownedBy": [
-    {
-      "type": "own",
-      "capitalShares": 100.0,
-      "holder": {
-        "name": "Zeitverlag Gerd Bucerius GmbH & Co KG",
-        "squuid": "5be1a6b6-dd6a-41c7-81ed-4225dceddcfb"
-      },
-      "squuid": "5be1a6b8-2490-4510-96da-66883f4f3eb9",
-      "state": "active"
-    }
-  ]
+  "credits": "IJK"
 }

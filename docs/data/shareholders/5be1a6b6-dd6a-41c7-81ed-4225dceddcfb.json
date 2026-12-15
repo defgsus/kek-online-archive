@@ -4,16 +4,6 @@
       "type": "own",
       "capitalShares": 100.0,
       "held": {
-        "name": "Zeit Online GmbH",
-        "squuid": "5be1a6b6-547b-49b7-8252-0c93219905df"
-      },
-      "squuid": "5be1a6b8-2490-4510-96da-66883f4f3eb9",
-      "state": "active"
-    },
-    {
-      "type": "own",
-      "capitalShares": 100.0,
-      "held": {
         "name": "Zeit Weltkunst Verlag GmbH",
         "squuid": "5be1a6b6-1ef2-4f74-a8ff-d3588cdf95c8"
       },
@@ -40,7 +30,7 @@
   "naturalPerson": false,
   "limitedPartnership": true,
   "squuid": "5be1a6b6-dd6a-41c7-81ed-4225dceddcfb",
-  "controlDate": "2026-06-16T13:28:49.092Z",
+  "controlDate": "2026-12-14T15:22:15.856Z",
   "streetNumber": "1",
   "organizations": [
     {
@@ -130,6 +120,33 @@
         "squuid": "5be1a6b1-6342-4d26-b652-73f0d5966344"
       },
       "squuid": "63bc2f9b-7d0f-4e82-82e4-7c88213a6af2",
+      "state": "active"
+    },
+    {
+      "type": "operate",
+      "held": {
+        "name": "www.zeit.de",
+        "squuid": "5be1a6b1-f69f-487a-a35f-7650b87c5eb2"
+      },
+      "squuid": "6b1fc9b1-b81a-42db-a33c-dae3fee982e1",
+      "state": "active"
+    },
+    {
+      "type": "operate",
+      "held": {
+        "name": "www.zeit.de/zeitmagazin",
+        "squuid": "6864deae-1752-4410-bb95-70ac7634712c"
+      },
+      "squuid": "6b1fc9c3-cee4-46f3-968e-6a71c60af750",
+      "state": "active"
+    },
+    {
+      "type": "operate",
+      "held": {
+        "name": "www.zeit.de/zett",
+        "squuid": "6348145c-9f47-4cf1-af6e-deee5fff2854"
+      },
+      "squuid": "6b1fc9d5-d1aa-4765-814e-65afe868a5a6",
       "state": "active"
     }
   ],
