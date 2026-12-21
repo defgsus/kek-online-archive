@@ -15774,11 +15774,11 @@ digraph {
     label="Biberacher Verlagsdruckerei GmbH & Co KG"
     num_owners=7
     num_owners_weighted=7.0000
-    num_medias=67
-    num_medias_weighted=0.9977
+    num_medias=6
+    num_medias_weighted=0.1068
     name="5be1a6b6-ba99-449f-a74f-0cacaf3ca418"
     in_degree=7
-    out_degree=3
+    out_degree=2
   ];
   1315 [
     type=shareholder
@@ -15786,7 +15786,7 @@ digraph {
     label="Biberacher Verlagsdruckerei Verwaltungsgesellschaft mbH"
     num_owners=1
     num_owners_weighted=1.0000
-    num_medias=67
+    num_medias=6
     num_medias_weighted=0.0000
     name="5ebba705-8d85-46a9-8a98-73136ce93222"
     in_degree=1
@@ -37314,8 +37314,8 @@ digraph {
     label="Dölle, Dr. Axel"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=67
-    num_medias_weighted=0.0864
+    num_medias=6
+    num_medias_weighted=0.0093
     name="5be1a6b6-36c2-49cf-bf42-cfd45e48e02a"
     in_degree=0
     out_degree=1
@@ -68982,8 +68982,8 @@ digraph {
     label="Huber, Dr. Bertram"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=67
-    num_medias_weighted=0.0277
+    num_medias=6
+    num_medias_weighted=0.0030
     name="5be1a6b6-a187-4845-9d5a-85bd4dafea1c"
     in_degree=0
     out_degree=1
@@ -92286,8 +92286,8 @@ digraph {
     label="Matouschek, Peter"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=67
-    num_medias_weighted=0.0216
+    num_medias=6
+    num_medias_weighted=0.0023
     name="5be1a6b6-99bc-4af1-b720-c91bfe9ceec9"
     in_degree=0
     out_degree=1
@@ -96606,8 +96606,8 @@ digraph {
     label="Metzger, Rolf"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=67
-    num_medias_weighted=0.0254
+    num_medias=6
+    num_medias_weighted=0.0027
     name="5be1a6b6-34ee-44bc-8d0c-2d866ad395eb"
     in_degree=0
     out_degree=1
@@ -127134,8 +127134,8 @@ digraph {
     label="Riess, Dr. Carl"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=141
-    num_medias_weighted=0.8891
+    num_medias=88
+    num_medias_weighted=0.8191
     name="5be1a6b6-3cbd-435b-b8bb-11b4e4cdc50e"
     in_degree=0
     out_degree=2
@@ -132030,11 +132030,11 @@ digraph {
     label="Sabathil-Diederich, Julia"
     num_owners=0
     num_owners_weighted=0.0000
-    num_medias=141
-    num_medias_weighted=2.1506
+    num_medias=88
+    num_medias_weighted=1.4736
     name="5be1a6b6-d082-494d-b30c-b75110d59425"
     in_degree=0
-    out_degree=4
+    out_degree=3
   ];
   11003 [
     type=shareholder
@@ -137661,7 +137661,7 @@ digraph {
     num_medias=67
     num_medias_weighted=19.9867
     name="5be1a6b6-6027-417f-a9c2-9d0d12c3642b"
-    in_degree=22
+    in_degree=20
     out_degree=50
   ];
   11472 [
@@ -220077,10 +220077,6 @@ digraph {
     weight=2
     type=owns
   ];
-  1314 -> 11471 [
-    weight=2.42
-    type=owns
-  ];
   1315 -> 1314 [
     weight=1
     type=owns
@@ -264955,10 +264951,6 @@ digraph {
   ];
   11002 -> 10446 [
     weight=46.2
-    type=owns
-  ];
-  11002 -> 11471 [
-    weight=16.92
     type=owns
   ];
   11006 -> 13502 [
